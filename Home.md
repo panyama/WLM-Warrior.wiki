@@ -1,0 +1,1 @@
+GSE is an alternative advanced macro editor and engine for World of Warcraft. It uses Travis for UnitTests, Coveralls to report on test coverage and the Curse packager to build and publish GSE. https://wowlazymacros.com
